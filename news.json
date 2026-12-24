@@ -1,8 +1,22 @@
 {
   "version": 1,
   "site": "https://sionrealtypm.com",
-  "updated_at": "2026-12-24T14:01:08Z",
+  "updated_at": "2026-12-24T14:56:02.677Z",
   "articles": [
+    {
+      "slug": "us-apartment-vacancies-immigration-enforcement-december-2026",
+      "category": "Market",
+      "kind": "U.S. rental market",
+      "title": "Apartment vacancies rise after immigration enforcement, WSJ reports",
+      "summary": "The Wall Street Journal reports that some apartment owners are losing rental income after immigration enforcement operations. At one 300-unit complex in San Antonio, Texas, about one in five units is vacant and monthly rents fell from $1,000 to $700.",
+      "body": "A December 23 report by Rebecca Picciotto in The Wall Street Journal examines how tenant departures following federal immigration enforcement can strain the finances of apartment properties. One example is a 300-unit complex in San Antonio, Texas. The Journal reported that several tenants left after federal agents arrested three residents in 2025. The complex now has roughly 20% vacancy, and monthly rents have fallen from $1,000 to $700.\n\nLower occupancy and lower rents can squeeze a property’s budget at the same time. When fewer units generate rent and each brings in less, owners have less cash for maintenance, operating costs and debt payments. A prolonged shortfall can increase the risk of foreclosure for a property with a mortgage.\n\nThe San Antonio figures describe a single apartment complex. The report does not establish comparable vacancy or rent changes in Orlando or MetroWest.",
+      "source_name": "The Wall Street Journal — Rebecca Picciotto",
+      "source_url": "https://www.wsj.com/real-estate/a-road-to-foreclosure-how-the-immigration-crackdown-is-sinking-landlords-17c176a2",
+      "source_date": "Published December 23, 2026. The San Antonio enforcement operation described in the report occurred in 2025.",
+      "chart": "",
+      "status": "published",
+      "published": "2026-12-24"
+    },
     {
       "slug": "orlando-pulse-memorial-site-construction-update-december-2026",
       "category": "Orange County",
