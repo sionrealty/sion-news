@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "rentals-apply-online-home-navigation",
+  "release": "homepage-new-year-2027-countdown",
   "files": [
     {
       "path": "portal/api.php",
@@ -53,7 +53,7 @@
     },
     {
       "path": "home/index.html",
-      "sha256": "45be57a525527ce2c7dfc5b19d1509bfe01536a7fa9fc25b2ce953ed01caeef6",
+      "sha256": "d43558a51d9a6bf47c291dda332c7b4a9b54af1c5733f8fd117ecf5a84605416",
       "patch": "home/index.patch.json"
     },
     {
