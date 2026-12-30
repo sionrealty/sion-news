@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "homepage-new-year-2027-autoplay",
+  "release": "homepage-new-year-2027-gentle-motion",
   "files": [
     {
       "path": "portal/api.php",
@@ -53,7 +53,7 @@
     },
     {
       "path": "home/index.html",
-      "sha256": "2a18e9e04ca64319bc67e51467b41f7c522c2b6e495596b33e06d902f182e573",
+      "sha256": "e6305378fc505b1c13717ac583976bab5eed40e9c6f918d6d3978c6e1c2afc20",
       "patch": "home/index.patch.json"
     },
     {
