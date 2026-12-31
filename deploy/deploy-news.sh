@@ -24,6 +24,16 @@ if test -z "$PHP"; then echo "PHP executable not found; no deployment performed"
 "$PHP" -l "$SOURCE"
 # Add narrowly scoped public aliases without replacing existing host rules.
 ROOT=/home2/sionreal/public_html
+# Publish the Search Console ownership file at its required public URL.
+VERIFY_FILE=googleb82e90f4b5b4753b.html
+if ! cmp -s "$REPO/site/$VERIFY_FILE" "$ROOT/$VERIFY_FILE"; then
+  VERIFY_TEMP=$(mktemp "$ROOT/.google-verify.XXXXXX")
+  trap 'rm -f "$VERIFY_TEMP"' 0 HUP INT TERM
+  cp "$REPO/site/$VERIFY_FILE" "$VERIFY_TEMP"
+  chmod 644 "$VERIFY_TEMP"
+  mv -fT "$VERIFY_TEMP" "$ROOT/$VERIFY_FILE"
+  trap - 0 HUP INT TERM
+fi
 RULES="$ROOT/.htaccess"
 test ! -L "$RULES"
 if ! test -f "$RULES" || ! grep -Fxq '# BEGIN SION PUBLIC ALIASES' "$RULES"; then
